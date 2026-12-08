@@ -430,6 +430,12 @@
   .hero__chat { --cw: clamp(230px, 18.5vw, 280px); }
   @media (max-width: 860px) { .ring { --cw: 128px; --R: 180px; height: 230px; } .close__ph img { width: 38vw; } }
   .v-page .hero__label{font-size:clamp(1.05rem,.8rem + .7vw,1.4rem)!important;letter-spacing:.1em;font-weight:500}
+
+  .bar__home { font-size: var(--v-t-sm); color: var(--v-ink-soft); text-decoration: none; margin-right: auto; margin-left: var(--v-5); padding: .5rem .2rem; white-space: nowrap; }
+  .bar__home:hover { color: var(--v-berry-deep); text-decoration: underline; text-underline-offset: .2em; }
+  .foot__home { font-weight: 500; color: var(--v-berry-deep); text-decoration: none; padding: .5rem 0; }
+  .foot__home:hover { text-decoration: underline; text-underline-offset: .2em; }
+  @media (max-width: 860px) { .bar__home { display: none; } }
 </style>
 </head>
 <body>
@@ -439,6 +445,7 @@
 
   <header class="bar">
     <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Flower Lab</a>
+    <a class="bar__home" href="https://irinamaster.com/">← На главную</a>
     <nav class="bar__right" aria-label="Быстрые ссылки">
       <a class="bar__tel" href="tel:+79279121100">+7 (927) 912-11-00</a>
     </nav>
@@ -712,9 +719,9 @@
           </div></div>
         </div>
         <footer class="foot">
-          <span class="foot__brand"><i aria-hidden="true"></i>Flower Lab · Саратов · Советская ул., 25А</span>
-          <span class="foot__more">Букеты с доставкой по городу и области, букеты невесты, шары и подарки</span>
-          <span class="foot__made">Сайт сделан студией <a href="https://irinamaster.com" target="_blank" rel="noopener">«Мастер»</a></span>
+          <span class="foot__brand"><i aria-hidden="true"></i>Flower Lab · Советская ул., 25А</span>
+          <a class="foot__home" href="https://irinamaster.com/">← Вернуться на главную</a>
+          <span class="foot__made">Сайт сделан студией <a href="https://irinamaster.com/">«Мастер»</a></span>
         </footer>
       </div>
     </section>
